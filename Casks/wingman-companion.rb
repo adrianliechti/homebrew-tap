@@ -1,6 +1,6 @@
 cask "wingman-companion" do
-  version "0.1.0"
-  sha256 "064b7a60a518b68afe37287ade83a84a0ff5c9700c2f2233d3cb065c030a7618"
+  version "0.1.1"
+  sha256 "2222a7d4b5a8529b0f6d5e75ce5fbfefab67d33062ee75436b03ec6b3fa6a3f7"
 
   url "https://github.com/adrianliechti/wingman-companion/releases/download/v#{version}/wingman-companion_#{version}_macOS_arm64.zip"
   name "Wingman"
@@ -13,7 +13,7 @@ cask "wingman-companion" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :sonoma
+  depends_on macos: :tahoe
 
   app "Wingman.app"
 
