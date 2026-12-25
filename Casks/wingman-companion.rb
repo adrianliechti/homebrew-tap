@@ -1,6 +1,6 @@
 cask "wingman-companion" do
-  version "0.1.1"
-  sha256 "2222a7d4b5a8529b0f6d5e75ce5fbfefab67d33062ee75436b03ec6b3fa6a3f7"
+  version "0.2.0"
+  sha256 "6476415f6ea944f2fc4fd109be4ad02df34d7a803f048cd4691f5be07dd7e162"
 
   url "https://github.com/adrianliechti/wingman-companion/releases/download/v#{version}/wingman-companion_#{version}_macOS_arm64.zip"
   name "Wingman"
@@ -20,7 +20,7 @@ cask "wingman-companion" do
   # Only remove quarantine from the installed app after verifying the pinned signer.
   postflight_steps do
     run "/usr/bin/codesign",
-        args: ["--verify", "--strict", '-R=identifier "com.adrianliechti.wingman" and certificate leaf = H"A546D2AC6D1AEE55E7E61DD15A4C265663C967E2"', "{{appdir}}/Wingman.app"]
+        args: ["--verify", "--strict", '-R=identifier "com.adrianliechti.wingman" and certificate leaf = H"FE51AA315EAE929C7190968F9E8DB5C9AE5C37D3"', "{{appdir}}/Wingman.app"]
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Wingman.app"]
   end
 
