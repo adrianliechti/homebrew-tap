@@ -1,6 +1,6 @@
 cask "wingman-app" do
-  version "0.23.6"
-  sha256 "e92b05c6b7577a7af40ab27c9d4099d75303239e3edacea7eae94896450a2075"
+  version "0.24.0"
+  sha256 "125f6fb9c6ca1a6f370b6f4bcac51f0844f8c70efaf55bbba24b6623447cd1b9"
 
   url "https://github.com/adrianliechti/wingman-agent/releases/download/v#{version}/wingman-app_#{version}_macOS_arm64.zip"
   name "Wingman Agent"
@@ -13,13 +13,14 @@ cask "wingman-app" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :monterey
+  depends_on macos: :tahoe
 
   app "Wingman Agent.app"
 
-  # The app is not code-signed / notarized, so macOS quarantines the download
-  # and refuses to open it. Strip the quarantine attribute on install.
+  # Check the installed app before clearing its quarantine flag.
   postflight_steps do
+    run "/usr/bin/codesign",
+        args: ["--verify", "--strict", '-R=identifier "com.adrianliechti.wingman-agent" and certificate leaf = H"5B0B45C63F3A49ABE436AC70A39494D14355D6FF"', "{{appdir}}/Wingman Agent.app"]
     run "/usr/bin/xattr",
         args: ["-dr", "com.apple.quarantine", "{{appdir}}/Wingman Agent.app"]
   end
