@@ -4,11 +4,11 @@ cask "scout-cli" do
 
   on_macos do
     on_arm do
-      sha256 "e68093ef5c9bd4a7a5b3baa27eaa5d8ab681a23be60552ab79b887813f76cbfe"
+      sha256 "2a44681868d042cc6fefec613393e30b16cee390e74a6cb4c47670bcdfefab76"
       url "https://github.com/adrianliechti/scout/releases/download/v#{version}/scout_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b9d4f2325f529ab325254b9d5de5c27cc3eb2972ddf2ad66181319aaec9bfb0b"
+      sha256 "3b739448eeb3bb46ade3a45bd5d6147a6a7b600ccc0f3a217d349dec11dd9eba"
       url "https://github.com/adrianliechti/scout/releases/download/v#{version}/scout_#{version}_darwin_amd64.tar.gz"
     end
   end
