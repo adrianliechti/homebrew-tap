@@ -1,6 +1,6 @@
 cask "wingman-app" do
-  version "0.25.0"
-  sha256 "dfb4a71ec55fe921b774188d6774cbc6953c4d0396ec546d311e01af893ac872"
+  version "0.25.1"
+  sha256 "51e8439bcd66bdfd99b164e0684ebb5aafa400480ecbc3a183ae922063444d62"
 
   url "https://github.com/adrianliechti/wingman-agent/releases/download/v#{version}/wingman-app_#{version}_macOS_arm64.zip"
   name "Wingman Agent"
