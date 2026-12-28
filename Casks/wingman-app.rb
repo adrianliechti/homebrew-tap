@@ -1,6 +1,6 @@
 cask "wingman-app" do
-  version "0.25.2"
-  sha256 "dfb34536b2bcd5ee3f428f787a185ded0fff296efbb39aa998cfca9a21572dce"
+  version "0.25.5"
+  sha256 "2699446b3c50f6cccbfc5289bf893a7ed43c9de23a2ca80f773cee8b1f5cfd38"
 
   url "https://github.com/adrianliechti/wingman-agent/releases/download/v#{version}/wingman-app_#{version}_macOS_arm64.zip"
   name "Wingman Agent"
@@ -20,7 +20,7 @@ cask "wingman-app" do
   # Check the installed app before clearing its quarantine flag.
   postflight_steps do
     run "/usr/bin/codesign",
-        args: ["--verify", "--strict", '-R=identifier "com.adrianliechti.wingman-agent" and certificate leaf = H"5B0B45C63F3A49ABE436AC70A39494D14355D6FF"', "{{appdir}}/Wingman Agent.app"]
+        args: ["--verify", "--strict", '-R=identifier "com.adrianliechti.wingman-agent" and certificate leaf = H"2386681CCBF67099255758C7B925460BF3829BBF"', "{{appdir}}/Wingman Agent.app"]
     run "/usr/bin/xattr",
         args: ["-dr", "com.apple.quarantine", "{{appdir}}/Wingman Agent.app"]
   end
