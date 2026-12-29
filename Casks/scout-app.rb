@@ -1,8 +1,8 @@
 cask "scout-app" do
-  version "0.3.5"
-  sha256 "8a83847e13e293962e6986d63472ac0aa028e1d164a1b47b52a9eeed1a84e284"
+  version "0.3.6"
+  sha256 "38537771ee260f50df3a80a2d307e0560a7201e8466768904df2ef7cf80d8154"
 
-  url "https://github.com/adrianliechti/scout/releases/download/v0.3.5/scout-app_0.3.5_macOS_arm64.zip"
+  url "https://github.com/adrianliechti/scout/releases/download/v0.3.6/scout-app_0.3.6_macOS_arm64.zip"
   name "Scout"
   desc "Tabbed browser powered by Scout"
   homepage "https://github.com/adrianliechti/scout"
