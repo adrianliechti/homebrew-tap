@@ -1,6 +1,6 @@
 cask "wingman-companion" do
-  version "0.2.1"
-  sha256 "a5753e69c456723e40e5788770cc0af9357e2820f644ef4c74622518ca7cbbec"
+  version "0.2.2"
+  sha256 "c4227277ea48a9807d43c308d76dc6b699967c3289ab8f4caa13209447ff16cd"
 
   url "https://github.com/adrianliechti/wingman-companion/releases/download/v#{version}/wingman-companion_#{version}_macOS_arm64.zip"
   name "Wingman"
