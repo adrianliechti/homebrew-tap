@@ -1,8 +1,8 @@
 cask "terminal-app" do
-  version "0.0.2"
-  sha256 "4a0183419909991e80d620e1eee9e9b44a48632b1fd7a79ece1a6cfcc60ab0cd"
+  version "0.0.3"
+  sha256 "940ce797b3efb8cb81ff9822f3e292922b93777dd52297c79ecbf3964408bb54"
 
-  url "https://github.com/adrianliechti/terminal/releases/download/v0.0.2/terminal-app_0.0.2_macOS_arm64.zip"
+  url "https://github.com/adrianliechti/terminal/releases/download/v0.0.3/terminal-app_0.0.3_macOS_arm64.zip"
   name "Terminal"
   desc "Terminal with tabs, panes and profiles"
   homepage "https://github.com/adrianliechti/terminal"
