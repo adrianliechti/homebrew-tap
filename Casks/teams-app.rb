@@ -1,8 +1,8 @@
 cask "teams-app" do
-  version "0.0.1"
-  sha256 "cbeb538b2568f83bc5d05194d11244fb50d917df8070f98c107a492a4f2f4af6"
+  version "0.0.2"
+  sha256 "a94b6e411318a6ba18d4b4018306aeee20923f2023ae8f5f7840d61d3704aa04"
 
-  url "https://github.com/adrianliechti/teams/releases/download/v0.0.1/teams-app_0.0.1_macOS_arm64.zip"
+  url "https://github.com/adrianliechti/teams/releases/download/v0.0.2/teams-app_0.0.2_macOS_arm64.zip"
   name "Teams Launcher"
   desc "Dedicated WebKit window for Microsoft Teams with session recovery"
   homepage "https://github.com/adrianliechti/teams"
